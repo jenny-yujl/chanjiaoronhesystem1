@@ -1,0 +1,24 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+bin/
+tmp/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Go
+go.work
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
